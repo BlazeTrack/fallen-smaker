@@ -1,0 +1,19 @@
+{
+  "name": "fallen-smaker-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fallen SMaker WhatsApp sticker bot for Replit",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bot.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.7.22",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

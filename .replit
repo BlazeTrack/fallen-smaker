@@ -1,0 +1,5 @@
+run = "npm start"
+entrypoint = "bot.js"
+
+[nix]
+channel = "stable-24_05"
